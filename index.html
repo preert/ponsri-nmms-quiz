@@ -496,7 +496,7 @@
                     <div>
                         <div class="flex items-center gap-2">
                             <span class="bg-emerald-400 text-slate-950 font-black text-[9px] px-2 py-0.5 rounded-full uppercase">Android App</span>
-                            <span id="apk-version-badge" class="text-xs text-indigo-200">v1.6.0</span>
+                            <span id="apk-version-badge" class="text-xs text-indigo-200">v1.6.1</span>
                         </div>
                         <h4 class="text-sm sm:text-base font-extrabold text-white">NMMS Ponsri Secure Mobile App</h4>
                         <p class="text-[11px] text-indigo-200/90">સુરક્ષિત પરીક્ષા મોડ: સ્ક્રીન જાગૃત રહે છે અને મિનિમાઇઝ કરવા પર ચેતવણી મળે છે.</p>
@@ -4285,7 +4285,7 @@ JSON ફોર્મેટ નીચે મુજબ હોવું જોઈ�
         }
 
         async function fetchLatestGitHubReleaseApk() {
-            const cachedTag = localStorage.getItem('cached_latest_apk_version') || 'v1.6.0';
+            const cachedTag = localStorage.getItem('cached_latest_apk_version') || 'v1.6.1';
             updateApkUiVersion(cachedTag, `https://github.com/Latestinssan2/ponsri-nmms-quiz/releases/download/${cachedTag}/NMMS_Ponsri_Secure_Exam.apk`);
 
             try {

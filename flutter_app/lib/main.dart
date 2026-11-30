@@ -4068,7 +4068,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           const SizedBox(height: 16),
           Center(
             child: Text(
-              'પી.એમ.શ્રી. પ્રાથમિક વિદ્યામંદિર પોંસરી • v1.6.0',
+              'પી.એમ.શ્રી. પ્રાથમિક વિદ્યામંદિર પોંસરી • v1.6.1',
               style: TextStyle(
                 fontSize: 11,
                 color: isDark ? Colors.white38 : Colors.black38,
