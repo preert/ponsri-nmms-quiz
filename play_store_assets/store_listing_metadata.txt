@@ -1,0 +1,40 @@
+=============================================================
+GOOGLE PLAY STORE LISTING METADATA
+=============================================================
+
+1. APP NAME (Max 30 characters):
+NMMS & CET Practice Tests
+[Length: 25 / 30]
+
+-------------------------------------------------------------
+2. SHORT DESCRIPTION (Max 80 characters):
+School-level practice quizzes & mock tests for NMMS (Std 8) & CET (Std 5).
+[Length: 74 / 80]
+
+-------------------------------------------------------------
+3. FULL DESCRIPTION (Up to 4000 characters):
+
+NMMS & CET Practice Tests is an internal school-level practice examination preparation application developed for PM SHRI PRATHMIK VIDHYAMANDIR PONSRI (Ta. Gandevi, Dist. Navsari, Gujarat) to assist primary and upper-primary students in preparing for competitive scholarship exams.
+
+IMPORTANT DISCLAIMER / સ્પષ્ટતા:
+• This app is an internal school-level practice platform developed by PM SHRI Prathmik Vidhyamandir Ponsri for its own students.
+• This is NOT an official government application.
+• This app is NOT affiliated with, associated with, authorized by, endorsed by, or in any way officially connected with the State Examination Board (SEB Gujarat), the Ministry of Education, the Government of Gujarat, the Government of India, or any other government authority or examination agency.
+• This app does NOT conduct, represent, or register candidates for the official NMMS or CET examinations. All mock tests and questions are prepared by school teachers strictly for internal practice and learning assessment.
+
+Official Government Sources for Examination Information:
+For official notifications, dates, guidelines, and registration regarding these exams, please refer exclusively to the official government websites:
+• NMMS (National Means cum Merit Scholarship Scheme): https://scholarships.gov.in
+• State Examination Board, Gujarat (SEB): https://sebexam.org
+
+Key Features:
+• School Practice Modules: Dedicated practice papers for both Class 5 (CET) and Class 8 (NMMS) syllabus.
+• Simulated Practice Environment: Experience self-paced test sessions with countdown timers and live progress tracking.
+• Gujarati Medium Interface: Questions, options, and explanations in simple, student-friendly Gujarati.
+• Instant Scorecard: View your score, correct vs incorrect answers, and time taken immediately after completing a test.
+• Detailed Answer Review: Review previous practice tests to understand solutions and improve knowledge.
+• School Leaderboard: Motivate self-improvement through school-level practice rankings.
+• Safe & Ad-Free Learning: Designed specifically for school students with no commercial advertisements or tracking.
+• Guest & Google Sign-In Support: Practice tests freely as a guest or sign in with your Google account to keep practice history synchronized across devices.
+
+Developed and maintained by PM SHRI PRATHMIK VIDHYAMANDIR PONSRI to encourage self-learning and academic practice for our school students.

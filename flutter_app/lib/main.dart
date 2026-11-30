@@ -1342,7 +1342,7 @@ class _NmmsAppState extends State<NmmsApp> {
     );
 
     return MaterialApp(
-      title: 'NMMS Ponsri Exam',
+      title: 'NMMS & CET Practice Tests',
       debugShowCheckedModeBanner: false,
       theme: theme,
       home: SplashScreen(
@@ -1508,7 +1508,7 @@ class _SplashScreenState extends State<SplashScreen>
                     ),
                     const SizedBox(height: 6),
                     Text(
-                      'NMMS Secure Examination Platform',
+                      'NMMS & CET Practice Platform',
                       style: TextStyle(
                         fontSize: 12,
                         color: primary,
@@ -2064,7 +2064,7 @@ class _ExamHomeScreenState extends State<ExamHomeScreen> {
                 return Scaffold(
                   appBar: AppBar(
                     title: Text(
-                      '${activeClass.examType} કસોટી પોર્ટલ',
+                      '${activeClass.examType} પ્રેક્ટિસ ટેસ્ટ',
                       style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18),
                     ),
                     actions: [
