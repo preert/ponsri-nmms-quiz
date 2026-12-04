@@ -82,6 +82,15 @@ class AppAuth {
       }
     } catch (e) {
       debugPrint('Google Sign-In notice: $e');
+      final msg = e.toString();
+      if (context.mounted && !msg.toLowerCase().contains('cancel')) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('Google સાઇન-ઇન નિષ્ફળ ગયું: $msg'),
+            duration: const Duration(seconds: 5),
+          ),
+        );
+      }
     }
     return false;
   }
